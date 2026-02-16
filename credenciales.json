@@ -1,0 +1,28 @@
+{
+  "database2": {
+    "host": "548b50f4-1fe9-4725-baea-e9f96bb4f092.hana.prod-us10.hanacloud.ondemand.com",
+    "usuario": "dbadmin",
+    "pass": "Analitica2022",
+    "puerto": 443,
+    "base_de_datos": null,
+    "driver": "HDBODBC"
+  },
+  "email": {
+    "sender": "cgsusaab@colsubsidio.com",
+    "password": "Abiba1jgi*",
+    "smtp_host": "smtp-mail.outlook.com",
+    "smtp_port": 587
+  },
+  "sftp": {
+    "host": "192.168.100.207",
+    "username": "proyectobi",
+    "password": "913u4Isw9$ob",
+    "port": 22,
+    "private_key_path": "./sftpkey.priv",
+    "_comment_private_key": "Ruta a la clave privada SSH. Se usa cuando auth_method='key' en config.json"
+  },
+  "encryption": {
+    "key": "tu_clave_de_descifrado_aqui",
+    "_comment": "Esta es la MISMA clave que usaste para cifrar los archivos"
+  }
+}
